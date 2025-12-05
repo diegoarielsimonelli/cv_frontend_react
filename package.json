@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://diegoarielsimonelli.github.io/cv_frontend_react",
+  "homepage": "https://diegoarielsimonelli.github.io/cv_frontend_react/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
