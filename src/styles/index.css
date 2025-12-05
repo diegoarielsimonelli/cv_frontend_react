@@ -1,0 +1,14 @@
+/* Breakpoints */
+/* Colores */
+/* Espaciado */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", "Verdana", sans-serif;
+  color: #222;
+  background-color: #fff;
+}/*# sourceMappingURL=index.css.map */

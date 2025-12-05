@@ -1,0 +1,114 @@
+@charset "UTF-8";
+/* Breakpoints */
+/* Colores */
+/* Espaciado */
+/* Breakpoints */
+/* Colores */
+/* Espaciado */
+.footer {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 1rem 2rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  background: transparent;
+  color: #222;
+  font-size: 0.95rem;
+}
+
+.copy p {
+  margin: 0;
+  color: #222;
+}
+
+.copy p a {
+  color: #0b5fff;
+  text-decoration: none;
+  -webkit-transition: color 150ms ease;
+  transition: color 150ms ease;
+}
+
+.copy p a:hover {
+  color: #004ee1;
+  text-decoration: underline;
+}
+
+/* cambios: icons en fila, sin decorado, tamaño x3 */
+.redes ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  /* quita decorado de lista */
+}
+
+.redes li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  cursor: pointer;
+}
+
+.redes li svg {
+  width: 60px;
+  /* triple tamaño (ej. si antes 20px → ahora 60px) */
+  height: 60px;
+  color: #0b5fff;
+  -webkit-transition: color 150ms ease, opacity 120ms ease, -webkit-transform 150ms ease;
+  transition: color 150ms ease, opacity 120ms ease, -webkit-transform 150ms ease;
+  transition: transform 150ms ease, color 150ms ease, opacity 120ms ease;
+  transition: transform 150ms ease, color 150ms ease, opacity 120ms ease, -webkit-transform 150ms ease;
+  opacity: 0.95;
+  vertical-align: middle;
+}
+
+.redes li:hover svg {
+  -webkit-transform: translateY(-3px) scale(1.05);
+          transform: translateY(-3px) scale(1.05);
+  color: #004ee1;
+  opacity: 1;
+}
+
+/* Responsive: reducir tamaño de íconos en pantallas pequeñas */
+@media (max-width: 600px) {
+  .footer {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    text-align: center;
+  }
+  .redes ul {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  .redes li svg {
+    width: 40px;
+    height: 40px;
+  }
+}
+/*# sourceMappingURL=Footer.module.css.map */

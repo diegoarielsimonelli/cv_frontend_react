@@ -1,0 +1,113 @@
+@charset "UTF-8";
+/* Breakpoints */
+/* Colores */
+/* Espaciado */
+.aside {
+  width: 280px;
+  padding: 1.25rem;
+  margin: 2rem 0;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(10, 10, 10, 0.04);
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  margin-left: 23%;
+  gap: 1rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #0b5fff;
+}
+
+/* Imagen de perfil */
+.imgCv {
+  width: 120px;
+  height: 120px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(11, 95, 255, 0.1);
+}
+
+/* Títulos de sección */
+.sectionTitle {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #222;
+}
+
+/* Perfil */
+.perfil p {
+  margin: 0.4rem 0.5rem;
+  padding: 0.5rem 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.9;
+}
+
+/* Contacto */
+.contacto .contactList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.contacto li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  color: #222;
+}
+.contacto li svg {
+  width: 18px;
+  height: 18px;
+  color: #222;
+  flex-shrink: 0;
+}
+.contacto .contactLink {
+  margin-left: 2px;
+  color: #222;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+.contacto .contactLink:hover {
+  text-decoration: underline;
+}
+.contacto .contactText {
+  margin: 2rem;
+}
+
+/* Idiomas */
+.idioma p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Responsive: en pantallas pequeñas ocupa 100% */
+@media (max-width: 900px) {
+  .aside {
+    width: 100%;
+    padding: 1rem;
+    margin-left: 5%;
+  }
+}
+@media (max-width: 600px) {
+  .aside {
+    margin-left: 0%;
+    width: 100%;
+  }
+}/*# sourceMappingURL=Aside.module.css.map */
