@@ -79,7 +79,10 @@ const Aside = () => {
 
       <section className={styles.idioma}>
         <h2 className={styles.sectionTitle}>Idiomas</h2>
-        <p>Inglés: Básico</p>
+        <p>
+          Inglés: Técnico (Lectura de documentación y recursos técnicos) |
+          Conversacional: Inicial.
+        </p>
       </section>
     </aside>
   );
